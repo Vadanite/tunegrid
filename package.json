@@ -1,0 +1,16 @@
+{
+  "name": "tunegrid",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "build": "pnpm --filter @tunegrid/extension build",
+    "zip": "pnpm --filter @tunegrid/extension zip",
+    "dev": "pnpm --filter @tunegrid/extension dev"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
